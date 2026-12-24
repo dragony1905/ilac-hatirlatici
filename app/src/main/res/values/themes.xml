@@ -24,6 +24,12 @@
         <item name="android:windowLightStatusBar">@bool/light_bars</item>
         <item name="android:windowLightNavigationBar">@bool/light_bars</item>
 
+        <item name="glassTintColor">@color/glass_tint</item>
+        <item name="blobColor1">@color/blob_1</item>
+        <item name="blobColor2">@color/blob_2</item>
+        <item name="blobColor3">@color/blob_3</item>
+        <item name="blobColor4">@color/blob_4</item>
+
         <item name="materialCardViewStyle">@style/Ilac.Card</item>
         <item name="shapeAppearanceCornerLarge">@style/Ilac.Shape.Large</item>
         <item name="shapeAppearanceCornerExtraLarge">@style/Ilac.Shape.ExtraLarge</item>
@@ -111,6 +117,6 @@
     </style>
 
     <style name="Ilac.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="android:color">@color/glass_tint</item>
+        <item name="android:color">?attr/glassTintColor</item>
     </style>
 </resources>

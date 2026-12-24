@@ -15,6 +15,7 @@ import androidx.core.os.LocaleListCompat
 import androidx.core.widget.doAfterTextChanged
 import com.dragony.ilachatirlatici.LocaleHelper
 import com.dragony.ilachatirlatici.R
+import com.dragony.ilachatirlatici.ThemeHelper
 import com.dragony.ilachatirlatici.alarm.Notifier
 import com.dragony.ilachatirlatici.alarm.Scheduler
 import com.dragony.ilachatirlatici.data.Settings
@@ -24,7 +25,7 @@ import com.google.android.material.chip.Chip
 import com.google.android.material.chip.ChipGroup
 import com.google.android.material.textfield.TextInputEditText
 
-class SettingsActivity : AppCompatActivity() {
+class SettingsActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -43,6 +44,38 @@ class SettingsActivity : AppCompatActivity() {
                 if (lang.isBlank()) LocaleListCompat.getEmptyLocaleList()
                 else LocaleListCompat.forLanguageTags(lang)
             )
+        }
+
+        choices(
+            findViewById(R.id.group_theme_mode),
+            listOf(
+                "system" to getString(R.string.theme_system),
+                "light" to getString(R.string.theme_light),
+                "dark" to getString(R.string.theme_dark),
+            ),
+            Settings.themeMode(this)
+        ) { mode ->
+            if (mode == Settings.themeMode(this)) return@choices
+            Settings.setThemeMode(this, mode)
+            ThemeHelper.applyNightMode(this)
+        }
+
+        val colorGroup = findViewById<ChipGroup>(R.id.group_color)
+        choices(
+            colorGroup,
+            ThemeHelper.colorThemes.map { it to getString(ThemeHelper.label(it)) },
+            Settings.colorTheme(this)
+        ) { key ->
+            if (key == Settings.colorTheme(this)) return@choices
+            Settings.setColorTheme(this, key)
+            recreate()
+        }
+        ThemeHelper.colorThemes.forEachIndexed { i, key ->
+            (colorGroup.getChildAt(i) as? Chip)?.apply {
+                chipIcon = ContextCompat.getDrawable(this@SettingsActivity, R.drawable.bg_circle)
+                chipIconTint = android.content.res.ColorStateList.valueOf(ThemeHelper.swatch(key))
+                isChipIconVisible = true
+            }
         }
 
         choices(

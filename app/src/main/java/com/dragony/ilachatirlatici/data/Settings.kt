@@ -22,6 +22,14 @@ object Settings {
     fun lowStock(ctx: Context): Int = p(ctx).getInt("low_stock", 5)
     fun setLowStock(ctx: Context, v: Int) = p(ctx).edit().putInt("low_stock", v).apply()
 
+    /** "system", "light" ya da "dark" */
+    fun themeMode(ctx: Context): String = p(ctx).getString("theme_mode", "system") ?: "system"
+    fun setThemeMode(ctx: Context, v: String) = p(ctx).edit().putString("theme_mode", v).apply()
+
+    /** "teal", "ocean", "lavender", "rose" ya da "sunset" */
+    fun colorTheme(ctx: Context): String = p(ctx).getString("color_theme", "teal") ?: "teal"
+    fun setColorTheme(ctx: Context, v: String) = p(ctx).edit().putString("color_theme", v).apply()
+
     /** Kaçırılan dozda haber verilecek kişinin adı (ör. "Annem"). Boşsa özellik kapalı. */
     fun familyName(ctx: Context): String = p(ctx).getString("family", "") ?: ""
     fun setFamilyName(ctx: Context, v: String) = p(ctx).edit().putString("family", v.trim()).apply()

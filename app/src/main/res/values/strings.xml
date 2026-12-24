@@ -111,4 +111,14 @@
     <string name="share_title">Tell your family</string>
     <string name="share_missed">I missed my %1$s dose at %2$s.</string>
     <string name="share_missed_named">Hi %1$s, I missed my %2$s dose at %3$s.</string>
+    <string name="set_theme">Theme</string>
+    <string name="set_color_theme">Color</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_ocean">Ocean</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_rose">Rose</string>
+    <string name="color_sunset">Sunset</string>
 </resources>

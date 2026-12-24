@@ -14,6 +14,7 @@ class App : Application() {
         if (lang.isNotBlank() && AppCompatDelegate.getApplicationLocales().isEmpty) {
             AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang))
         }
+        ThemeHelper.applyNightMode(this)
         Notifier.createChannels(LocaleHelper.wrap(this))
         Scheduler.rescheduleAll(this)
     }

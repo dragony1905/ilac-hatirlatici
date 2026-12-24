@@ -29,7 +29,7 @@ import com.google.android.material.timepicker.TimeFormat
 import java.time.DayOfWeek
 import java.time.format.TextStyle
 
-class EditMedActivity : AppCompatActivity() {
+class EditMedActivity : BaseActivity() {
 
     companion object {
         const val EXTRA_ID = "id"

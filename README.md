@@ -43,6 +43,7 @@
 | 🗓️ **Geçmiş** | Gün gün alınan, atlanan ve kaçırılan dozlar. |
 | 🌍 **Türkçe ve İngilizce** | Ayarlardan dil değiştirilebilir. |
 | 🌙 **Koyu tema** ve **cam görünüm** | Yavaşça hareket eden renkli arka plan üstünde buzlu cam kartlar ve yüzen cam alt menü. |
+| 🎨 **Tema seçimi** | Ayarlardan Sistem / Açık / Koyu mod ve 5 renk teması: Turkuaz, Okyanus, Lavanta, Gül, Gün batımı. |
 
 > Yukarıdaki görsel bir tanıtım çizimidir, uygulamadan alınmış ekran görüntüsü değildir.
 
@@ -103,7 +104,8 @@ gradle assembleDebug
 - Missed-dose alert after a delay you set
 - Optional "Tell family" button on missed doses: opens your phone's share sheet with a ready text. Nothing is sent automatically and no SMS permission is needed
 - Pill stock tracking with low-stock warning
-- History, Turkish and English (switch in Settings), dark theme
+- History, Turkish and English (switch in Settings)
+- Theme picker: System / Light / Dark and 5 color themes (Teal, Ocean, Lavender, Rose, Sunset)
 - Frosted glass cards over a slowly moving colorful background, with a floating glass bottom bar
 
 **Privacy:** only notification, exact alarm, start at boot and vibrate permissions. No SMS, contacts, location, accessibility or internet. Your data stays on your phone.

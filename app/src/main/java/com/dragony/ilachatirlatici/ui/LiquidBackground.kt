@@ -10,6 +10,7 @@ import android.util.AttributeSet
 import android.view.View
 import android.view.animation.LinearInterpolator
 import androidx.core.content.ContextCompat
+import com.google.android.material.color.MaterialColors
 import com.dragony.ilachatirlatici.R
 import kotlin.math.PI
 import kotlin.math.cos
@@ -29,10 +30,10 @@ class LiquidBackground @JvmOverloads constructor(
     }
 
     private val blobs = listOf(
-        Blob(ContextCompat.getColor(context, R.color.blob_1), 0.15f, 0.12f, 0.55f, 0.00f, 0.10f),
-        Blob(ContextCompat.getColor(context, R.color.blob_2), 0.90f, 0.30f, 0.50f, 0.25f, 0.12f),
-        Blob(ContextCompat.getColor(context, R.color.blob_3), 0.20f, 0.72f, 0.48f, 0.50f, 0.09f),
-        Blob(ContextCompat.getColor(context, R.color.blob_4), 0.85f, 0.92f, 0.45f, 0.75f, 0.11f),
+        Blob(MaterialColors.getColor(context, R.attr.blobColor1, ContextCompat.getColor(context, R.color.blob_1)), 0.15f, 0.12f, 0.55f, 0.00f, 0.10f),
+        Blob(MaterialColors.getColor(context, R.attr.blobColor2, ContextCompat.getColor(context, R.color.blob_2)), 0.90f, 0.30f, 0.50f, 0.25f, 0.12f),
+        Blob(MaterialColors.getColor(context, R.attr.blobColor3, ContextCompat.getColor(context, R.color.blob_3)), 0.20f, 0.72f, 0.48f, 0.50f, 0.09f),
+        Blob(MaterialColors.getColor(context, R.attr.blobColor4, ContextCompat.getColor(context, R.color.blob_4)), 0.85f, 0.92f, 0.45f, 0.75f, 0.11f),
     )
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private var t = 0f

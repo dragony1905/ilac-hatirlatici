@@ -18,7 +18,7 @@ interface Refreshable {
     fun refresh()
 }
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : BaseActivity() {
 
     private lateinit var toolbar: MaterialToolbar
     private lateinit var fab: ExtendedFloatingActionButton
