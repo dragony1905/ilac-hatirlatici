@@ -1,38 +1,54 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="İlaç Hatırlatıcı" width="100%">
+  <img src="docs/banner.svg" alt="İlaç Hatırlatıcı — İlacını saatinde al, gerisini bize bırak." width="100%">
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/APK-indir-0D9488?style=for-the-badge&logo=android&logoColor=white" alt="APK indir"></a>
-  <a href="../../actions"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/ilac-hatirlatici/build.yml?style=for-the-badge&label=derleme" alt="Derleme"></a>
-  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8+">
-  <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+  <a href="https://github.com/dragony1905/ilac-hatirlatici/releases/latest/download/IlacHatirlatici.apk">
+    <img src="docs/download.svg" alt="APK'yı indir — Android 8.0+ · ücretsiz" width="420">
+  </a>
+  <br>
+  <a href="https://github.com/dragony1905/ilac-hatirlatici/releases/latest/download/IlacHatirlatici.apk"><b>⬇️ IlacHatirlatici.apk dosyasını indir</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dragony1905/ilac-hatirlatici/releases/latest">Tüm sürümler</a>
 </p>
 
 <p align="center">
-  <b>İlacını saatinde al, aldığını tek dokunuşla işaretle, kaçırırsan aileni haberdar et.</b><br>
-  Reklam yok, hesap yok, internet yok. Verilerin sadece senin telefonunda kalır.
+  <a href="https://github.com/dragony1905/ilac-hatirlatici/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dragony1905/ilac-hatirlatici/build.yml?branch=main&style=flat-square&label=derleme" alt="Derleme durumu"></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/badge/Kotlin-Material%203-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin · Material 3">
+  <img src="https://img.shields.io/badge/internet%20izni-yok-0D9488?style=flat-square" alt="İnternet izni yok">
+</p>
+
+<p align="center">
+  İlacını saatinde al, aldığını tek dokunuşla işaretle, kaçırırsan istersen aileni haberdar et.<br>
+  <sub>Reklam yok · hesap yok · internet yok · veriler sadece telefonunda</sub>
 </p>
 
 ---
 
 ## ✨ Özellikler
 
+<p align="center">
+  <img src="docs/features.svg" alt="Özellikler: saatinde hatırlatma, bildirimden işaretleme, Bugün ekranı, aileye haber ver, stok ve geçmiş, veriler telefonda" width="100%">
+</p>
+
 | | |
 |---|---|
-| ⏰ **Saatinde bildirim** | Her ilaç için istediğin kadar saat ve gün. Bildirim alarm sesiyle çalar, telefon uykudayken bile gelir. |
-| ✅ **Tek dokunuşla işaretle** | Bildirimdeki **Aldım**, **10 dk sonra** ve **Atla** butonları. Uygulamayı açmana gerek yok. |
+| ⏰ **Saatinde hatırlatma** | Her ilaç için istediğin saatler ve günler. Bildirim alarm sesiyle çalar, telefon uykudayken bile gelir. |
+| ✅ **Bildirimden işaretle** | Bildirimdeki **Aldım**, **10 dk sonra** (erteleme süresi ayarlardan değişir) ve **Atla** butonları. Uygulamayı açmana gerek yok. |
 | 📊 **Bugün ekranı** | Günün dozları, ilerleme halkası, sıradaki doz ve son 7 günün uyum yüzdesi. |
-| 🔔 **Kaçırılan doz uyarısı** | Belirlediğin süre içinde işaretlenmeyen doz "kaçırıldı" sayılır ve seni uyarır. |
-| 👨‍👩‍👧 **Aileye haber ver** | Kaçırılan dozda "Haber ver" butonu, hazır bir mesajla WhatsApp gibi uygulamaları açar. Sen göndermeden hiçbir şey gitmez. |
-| 💊 **Stok takibi** | Kalan hap sayısını gir, her aldığında azalsın, bitmek üzereyken haber versin. |
+| 🔔 **Kaçırılan doz uyarısı** | Ayarladığın süre içinde işaretlenmeyen doz "kaçırıldı" sayılır ve seni uyarır. |
+| 👨‍👩‍👧 **Aileye haber ver** *(isteğe bağlı)* | Kaçırılan dozda telefonun paylaşım menüsünü hazır bir mesajla açar. Sen göndermeden hiçbir şey gitmez, SMS izni gerekmez. |
+| 💊 **Stok takibi** | Kalan hap sayısını gir, her aldığında azalsın, bitmek üzereyken uyarsın. |
 | 🗓️ **Geçmiş** | Gün gün alınan, atlanan ve kaçırılan dozlar. |
-| 🌍 **Türkçe ve İngilizce** | Telefon diline göre açılır, ayarlardan değiştirilebilir. |
-| 🌙 **Koyu tema** | Telefonun temasına uyar. |
+| 🌍 **Türkçe ve İngilizce** | Ayarlardan dil değiştirilebilir. |
+| 🌙 **Koyu tema** ve **cam görünüm** | Yavaşça hareket eden renkli arka plan üstünde buzlu cam kartlar ve yüzen cam alt menü. |
+
+> Yukarıdaki görsel bir tanıtım çizimidir, uygulamadan alınmış ekran görüntüsü değildir.
 
 ## 🔒 Gizlilik ve izinler
 
-Uygulama sadece hatırlatma için gereken izinleri ister. **SMS, rehber, konum, erişilebilirlik ya da internet izni yok**, bu yüzden Play Protect'e takılmaması gerekir.
+Uygulama sadece hatırlatma için gereken izinleri ister. **SMS, rehber, konum, erişilebilirlik ve internet izni yoktur.** Tüm veriler telefonunda kalır.
 
 | İzin | Neden |
 |---|---|
@@ -43,44 +59,66 @@ Uygulama sadece hatırlatma için gereken izinleri ister. **SMS, rehber, konum, 
 
 ## 📲 Kurulum
 
-1. Bu sayfada **[Releases → son sürüm](../../releases/latest)** bölümüne gir.
-2. **`IlacHatirlatici.apk`** dosyasını telefonuna indir.
-3. Dosyayı aç. "Bilinmeyen kaynaklardan yükleme" sorulursa izin ver.
-4. Uygulamayı açınca bildirim iznine **İzin ver** de.
-5. **İlaç ekle** ile ilk ilacını ekle. Ayarlardaki **Deneme hatırlatması gönder** ile bildirimi deneyebilirsin.
+1. **[APK'yı indir](https://github.com/dragony1905/ilac-hatirlatici/releases/latest/download/IlacHatirlatici.apk)** (ya da [son sürüm sayfasından](https://github.com/dragony1905/ilac-hatirlatici/releases/latest) `IlacHatirlatici.apk` dosyasını seç).
+2. İnen dosyayı aç. "Bilinmeyen kaynaklardan yükleme" sorulursa izin ver.
+3. Uygulamayı açınca bildirim iznine **İzin ver** de.
+4. **İlaç ekle** ile ilk ilacını ekle.
+5. Ayarlardaki **Deneme hatırlatması gönder** ile bildirimin geldiğini kontrol et.
 
 > 💡 Xiaomi, Huawei, Oppo gibi telefonlarda hatırlatmalar gecikirse: Ayarlar → Uygulamalar → İlaç Hatırlatıcı → Pil → **Kısıtlama yok**.
 
-## 🛠️ Nasıl derleniyor?
+## 🛠️ Geliştirme
 
-Her `main` dalına gönderimde GitHub Actions APK'yı derler ve **Releases** bölümüne `son-surum` olarak koyar. APK her seferinde aynı anahtarla imzalanır, böylece yeni sürümü eskisinin üstüne kurabilirsin.
+`main` dalına her gönderimde GitHub Actions APK'yı derler ve [Releases](https://github.com/dragony1905/ilac-hatirlatici/releases/latest) bölümüne `son-surum` etiketiyle koyar.
 
 ```
 app/src/main/java/com/dragony/ilachatirlatici/
-├── data/      İlaç ve doz kayıtları (telefonda JSON)
-├── alarm/     Alarm kurma, bildirimler, butonlar, yeniden başlatma
-└── ui/        Bugün, İlaçlarım, Geçmiş, İlaç düzenleme, Ayarlar
+├── data/    İlaç ve doz kayıtları
+├── alarm/   Alarm kurma, bildirimler, butonlar, yeniden başlatma
+└── ui/      Ekranlar ve arayüz
 ```
 
-Kendin derlemek istersen: JDK 17 ve Android SDK ile `gradle assembleDebug`.
+Kendin derlemek için JDK 17 ve Android SDK kurulu olsun:
+
+```bash
+gradle assembleDebug
+```
 
 ---
 
 <details>
-<summary>🇬🇧 English</summary>
+<summary><b>🇬🇧 English</b></summary>
+
+<br>
 
 **Pill Reminder** reminds you to take your medicines on time.
 
-- Reminders at any times and days you choose, with alarm sound, even in sleep mode
-- **Taken / Snooze / Skip** buttons right in the notification
-- Today screen with a progress ring, next dose and your 7-day score
-- Missed dose alerts, with an optional "Tell family" button that opens your messaging apps with a ready text (nothing is sent automatically)
-- Pill stock tracking with low stock warnings
-- History, dark theme, Turkish and English
+**[⬇️ Download the APK](https://github.com/dragony1905/ilac-hatirlatici/releases/latest/download/IlacHatirlatici.apk)** · [All releases](https://github.com/dragony1905/ilac-hatirlatici/releases/latest) · Android 8.0+ · free
 
-No ads, no account, no internet permission. All data stays on your phone.
+**Features**
 
-**Install:** download `IlacHatirlatici.apk` from [Releases](../../releases/latest) and open it on your phone.
+- Reminders at the times and days you choose, with alarm sound, even when the phone is asleep
+- **Taken / 10 min later (snooze, adjustable) / Skip** buttons right in the notification
+- Today screen with a progress ring, next dose and your last-7-days adherence %
+- Missed-dose alert after a delay you set
+- Optional "Tell family" button on missed doses: opens your phone's share sheet with a ready text. Nothing is sent automatically and no SMS permission is needed
+- Pill stock tracking with low-stock warning
+- History, Turkish and English (switch in Settings), dark theme
+- Frosted glass cards over a slowly moving colorful background, with a floating glass bottom bar
+
+**Privacy:** only notification, exact alarm, start at boot and vibrate permissions. No SMS, contacts, location, accessibility or internet. Your data stays on your phone.
+
+**Install**
+
+1. Download `IlacHatirlatici.apk` and open it.
+2. Allow installing from unknown sources if asked.
+3. Allow notifications.
+4. Add your first medicine.
+5. Use **Send a test reminder** in Settings to check that notifications arrive.
+
+On Xiaomi, Huawei or Oppo phones, set the app's battery option to **No restrictions** if reminders are late.
+
+**Build:** JDK 17 + Android SDK, then `gradle assembleDebug`. GitHub Actions builds every push to `main` and publishes the APK as the latest release.
 
 </details>
 

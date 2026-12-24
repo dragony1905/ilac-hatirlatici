@@ -4,15 +4,21 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <com.dragony.ilachatirlatici.ui.LiquidBackground
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="?android:attr/colorBackground">
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
 
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize"
+            android:layout_height="64dp"
+            app:titleTextAppearance="@style/Ilac.ToolbarTitle"
             app:navigationIcon="@drawable/ic_back"
             app:title="@string/settings" />
     </com.google.android.material.appbar.AppBarLayout>
@@ -67,7 +73,7 @@
                 android:layout_width="wrap_content" android:layout_height="wrap_content"
                 android:text="@string/set_family" />
             <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                style="@style/Ilac.TextInput"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/set_family_hint"
@@ -91,6 +97,7 @@
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:background="@drawable/glass_sheen"
                     android:orientation="vertical"
                     android:padding="16dp">
                     <TextView
@@ -110,20 +117,20 @@
                         android:textColor="?attr/colorOnSurfaceVariant" />
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_notif"
-                        style="@style/Widget.Material3.Button.TonalButton"
+                        style="@style/Ilac.GlassButton"
                         android:layout_width="match_parent" android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
                         android:text="@string/open_notif_settings"
                         app:icon="@drawable/ic_bell" />
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_exact"
-                        style="@style/Widget.Material3.Button.TonalButton"
+                        style="@style/Ilac.GlassButton"
                         android:layout_width="match_parent" android:layout_height="wrap_content"
                         android:text="@string/open_exact_settings"
                         app:icon="@drawable/ic_time" />
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_app"
-                        style="@style/Widget.Material3.Button.TonalButton"
+                        style="@style/Ilac.GlassButton"
                         android:layout_width="match_parent" android:layout_height="wrap_content"
                         android:text="@string/open_app_settings"
                         app:icon="@drawable/ic_settings" />

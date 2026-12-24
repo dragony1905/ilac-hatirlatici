@@ -21,4 +21,19 @@
     <color name="status_skipped">#94A3B8</color>
     <color name="status_missed">#F87171</color>
     <color name="status_due">#FBBF24</color>
+
+    <!-- Liquid Glass -->
+    <color name="glass_fill">#1AFFFFFF</color>
+    <color name="glass_fill_strong">#2EFFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="glass_sheen">#1FFFFFFF</color>
+    <color name="glass_tint">#405EEAD4</color>
+    <color name="bg_top">#07121A</color>
+    <color name="bg_mid">#0A1424</color>
+    <color name="bg_bottom">#140B1C</color>
+    <color name="blob_1">#990D9488</color>
+    <color name="blob_2">#8C4F46E5</color>
+    <color name="blob_3">#73BE185D</color>
+    <color name="blob_4">#66B45309</color>
+    <color name="glass_dialog">#F21A2230</color>
 </resources>
