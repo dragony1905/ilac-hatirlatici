@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">İlaç Hatırlatıcı</string>
+
+    <string name="tab_today">Bugün</string>
+    <string name="tab_meds">İlaçlarım</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="settings">Ayarlar</string>
+    <string name="add_med">İlaç ekle</string>
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="delete">Sil</string>
+    <string name="save">Kaydet</string>
+    <string name="turn_on">Aç</string>
+
+    <string name="greeting_morning">Günaydın</string>
+    <string name="greeting_day">İyi günler</string>
+    <string name="greeting_evening">İyi akşamlar</string>
+    <string name="greeting_night">İyi geceler</string>
+    <string name="summary_none">Bugün planlı ilaç yok</string>
+    <string name="summary_all_done">Bugünkü ilaçlar tamam!</string>
+    <string name="summary_left">Bugün %1$d doz kaldı</string>
+    <string name="next_dose">Sıradaki: %1$s · %2$s</string>
+    <string name="next_none">Bugün başka doz yok</string>
+    <string name="week_rate">Son 7 gün: %%%1$d alındı</string>
+    <string name="week_none">Haftalık puanın burada görünecek</string>
+    <string name="today_doses">Bugünkü dozlar</string>
+    <string name="banner_notif_off">Bildirimler kapalı, bu yüzden hatırlatmalar sana ulaşamaz.</string>
+    <string name="empty_today_no_meds">İlk ilacını aşağıdaki butonla ekle.</string>
+    <string name="empty_today">Bugün için planlı doz yok.</string>
+    <string name="empty_meds">Henüz ilaç yok.\nBaşlamak için \"İlaç ekle\"ye dokun.</string>
+    <string name="empty_history">Aldığın, atladığın ya da kaçırdığın dozlar burada görünür.</string>
+
+    <string name="status_taken_at">Alındı · %1$s</string>
+    <string name="status_skipped">Atlandı</string>
+    <string name="status_missed">Kaçırıldı</string>
+    <string name="status_due">İçme zamanı</string>
+    <string name="status_planned">Planlandı</string>
+    <string name="paused">Durduruldu</string>
+    <string name="stock_badge">%1$d kaldı</string>
+    <string name="every_day">Her gün</string>
+    <string name="weekdays">Hafta içi</string>
+
+    <string name="action_taken">Aldım</string>
+    <string name="action_taken_late">Aldım</string>
+    <string name="action_skip">Atla</string>
+    <string name="action_snooze_n">%1$d dk sonra</string>
+    <string name="action_undo">Geri al</string>
+    <string name="action_tell_family">Haber ver: %1$s</string>
+
+    <string name="title_new_med">Yeni ilaç</string>
+    <string name="title_edit_med">İlacı düzenle</string>
+    <string name="field_name">İlaç adı</string>
+    <string name="field_dose">Doz</string>
+    <string name="field_dose_hint">ör. 1 tablet, 5 ml</string>
+    <string name="field_note">Not (isteğe bağlı)</string>
+    <string name="field_note_hint">ör. tok karnına</string>
+    <string name="section_times">Saatler</string>
+    <string name="add_time">Saat ekle</string>
+    <string name="pick_time">Hatırlatma saati</string>
+    <string name="section_days">Günler</string>
+    <string name="section_color">Renk</string>
+    <string name="color_n">Renk %1$d</string>
+    <string name="section_stock">Stok</string>
+    <string name="field_stock">Kalan adet (isteğe bağlı)</string>
+    <string name="field_stock_help">Her aldığında bir azalır, bitmek üzereyken seni uyarır.</string>
+    <string name="field_active">Hatırlatmalar açık</string>
+    <string name="error_name">Lütfen bir ad yaz</string>
+    <string name="error_times">En az bir saat ekle</string>
+    <string name="error_days">En az bir gün seç</string>
+    <string name="warn_inexact">Tam zamanlı alarmlar kapalı, hatırlatmalar birkaç dakika gecikebilir.</string>
+    <string name="delete_title">%1$s silinsin mi?</string>
+    <string name="delete_message">Hatırlatmaları durur. Geçmiş kayıtlar kalır.</string>
+
+    <string name="set_language">Dil</string>
+    <string name="lang_system">Telefonun dili</string>
+    <string name="set_snooze">Erteleme süresi</string>
+    <string name="set_missed">Doz şu kadar süre sonra kaçırıldı sayılsın</string>
+    <string name="set_low_stock">Stok uyarısı</string>
+    <string name="minutes_n">%1$d dk</string>
+    <string name="pieces_n">%1$d kalınca</string>
+    <string name="set_family">Aile üyesi</string>
+    <string name="set_family_hint">Ad (ör. Annem)</string>
+    <string name="set_family_help">Bir doz kaçırılınca \"haber ver\" butonu, hazır bir mesajla mesajlaşma uygulamalarını açar. Sen göndermeden hiçbir şey gitmez.</string>
+    <string name="set_reliability">Hatırlatma güvenilirliği</string>
+    <string name="status_notif_on">✓ Bildirimler açık</string>
+    <string name="status_notif_off">✗ Bildirimler kapalı</string>
+    <string name="status_exact_on">✓ Tam zamanlı alarmlar açık</string>
+    <string name="status_exact_off">✗ Tam zamanlı alarmlar kapalı</string>
+    <string name="battery_tip">Bazı telefonlar (Xiaomi, Huawei, Oppo, Samsung) pil tasarrufu için uygulamaları durdurur. Hatırlatmalar gecikirse uygulama ayarlarından pil kullanımını \"Kısıtlama yok\" yap.</string>
+    <string name="open_notif_settings">Bildirim ayarları</string>
+    <string name="open_exact_settings">Tam zamanlı alarmlara izin ver</string>
+    <string name="open_app_settings">Uygulama ve pil ayarları</string>
+    <string name="send_test">Deneme hatırlatması gönder</string>
+    <string name="about_text">İlaç Hatırlatıcı %1$s\nVerilerin bu telefonda kalır. Uygulamanın internet erişimi yok.</string>
+
+    <string name="channel_doses">Doz hatırlatmaları</string>
+    <string name="channel_doses_desc">İlaç saati gelince çalar</string>
+    <string name="channel_alerts">Kaçırılan dozlar ve stok</string>
+    <string name="channel_alerts_desc">Kaçırılan doz ve azalan stok uyarıları</string>
+    <string name="notif_dose_title">%1$s zamanı</string>
+    <string name="notif_dose_text">%1$s · %2$s</string>
+    <string name="notif_stock_left">%1$d adet kaldı</string>
+    <string name="notif_missed_title">%1$s dozu kaçırıldı</string>
+    <string name="notif_missed_text">%1$s dozu alındı olarak işaretlenmedi.</string>
+    <string name="notif_stock_title">%1$s bitmek üzere</string>
+    <string name="notif_stock_text">Sadece %1$d adet kaldı. Yenisini alma zamanı gelmiş olabilir.</string>
+    <string name="notif_test_title">Hatırlatmalar çalışıyor 🎉</string>
+    <string name="notif_test_text">İlaç hatırlatmaların böyle görünecek.</string>
+    <string name="share_title">Ailene haber ver</string>
+    <string name="share_missed">%2$s saatindeki %1$s dozumu kaçırdım.</string>
+    <string name="share_missed_named">Merhaba %1$s, %3$s saatindeki %2$s dozumu kaçırdım.</string>
+</resources>

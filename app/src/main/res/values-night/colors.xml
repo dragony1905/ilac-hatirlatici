@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#5EEAD4</color>
+    <color name="md_on_primary">#003731</color>
+    <color name="md_primary_container">#115E59</color>
+    <color name="md_on_primary_container">#CCFBF1</color>
+    <color name="md_secondary">#A5B4FC</color>
+    <color name="md_on_secondary">#1E1B4B</color>
+    <color name="md_secondary_container">#3730A3</color>
+    <color name="md_on_secondary_container">#E0E7FF</color>
+    <color name="md_tertiary">#FDA4AF</color>
+    <color name="md_background">#0C1514</color>
+    <color name="md_surface">#0C1514</color>
+    <color name="md_on_surface">#DDE7E5</color>
+    <color name="md_surface_variant">#1E2B29</color>
+    <color name="md_on_surface_variant">#B4C4C1</color>
+    <color name="md_outline">#6F807D</color>
+    <color name="card">#152220</color>
+
+    <color name="status_taken">#4ADE80</color>
+    <color name="status_skipped">#94A3B8</color>
+    <color name="status_missed">#F87171</color>
+    <color name="status_due">#FBBF24</color>
+</resources>
