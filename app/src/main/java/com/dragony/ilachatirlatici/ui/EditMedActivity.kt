@@ -205,7 +205,7 @@ class EditMedActivity : AppCompatActivity() {
             v.background = GradientDrawable().apply {
                 shape = GradientDrawable.OVAL
                 setColor(c)
-                if (i == color) setStroke(stroke, outline)
+                if (i == this@EditMedActivity.color) setStroke(stroke, outline)
             }
             v.contentDescription = getString(R.string.color_n, i + 1)
             v.layoutParams = LinearLayout.LayoutParams(size, size).apply { marginEnd = gap }
