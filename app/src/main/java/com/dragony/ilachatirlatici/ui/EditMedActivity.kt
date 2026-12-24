@@ -9,6 +9,13 @@ import android.widget.LinearLayout
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.widget.doAfterTextChanged
 import com.dragony.ilachatirlatici.LocaleHelper
+import com.dragony.ilachatirlatici.MedType
+import com.dragony.ilachatirlatici.ui.widget.IosSwitch
+import com.dragony.ilachatirlatici.ui.widget.pressable
+import android.content.res.ColorStateList
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.TextView
 import com.dragony.ilachatirlatici.Palette
 import com.dragony.ilachatirlatici.R
 import com.dragony.ilachatirlatici.TimeUtil
@@ -20,7 +27,6 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.material.chip.Chip
 import com.google.android.material.chip.ChipGroup
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.snackbar.Snackbar
 import com.google.android.material.textfield.TextInputEditText
 import com.google.android.material.textfield.TextInputLayout
@@ -39,10 +45,12 @@ class EditMedActivity : BaseActivity() {
     private val times = mutableListOf<Int>()
     private var days = Medication.ALL_DAYS
     private var color = 0
+    private var medType = "pill"
 
     private lateinit var timesGroup: ChipGroup
     private lateinit var daysGroup: ChipGroup
     private lateinit var colorsRow: LinearLayout
+    private lateinit var typesRow: LinearLayout
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -66,26 +74,31 @@ class EditMedActivity : BaseActivity() {
         val dose = findViewById<TextInputEditText>(R.id.dose)
         val note = findViewById<TextInputEditText>(R.id.note)
         val stock = findViewById<TextInputEditText>(R.id.stock)
-        val active = findViewById<MaterialSwitch>(R.id.active)
+        val active = findViewById<IosSwitch>(R.id.active)
         timesGroup = findViewById(R.id.times)
         daysGroup = findViewById(R.id.days)
         colorsRow = findViewById(R.id.colors)
+        typesRow = findViewById(R.id.types)
 
         val med = existing
         if (savedInstanceState != null) {
+            active.setChecked(true, false)
             savedInstanceState.getIntArray("times")?.let { times.addAll(it.toList()) }
             days = savedInstanceState.getInt("days", Medication.ALL_DAYS)
             color = savedInstanceState.getInt("color", 0)
+            medType = savedInstanceState.getString("type") ?: "pill"
         } else if (med != null) {
             name.setText(med.name)
             dose.setText(med.dose)
             note.setText(med.note)
             if (med.stock >= 0) stock.setText(med.stock.toString())
-            active.isChecked = med.active
+            active.setChecked(med.active, false)
+            medType = med.type
             times.addAll(med.times)
             days = med.days
             color = med.color
         } else {
+            active.setChecked(true, false)
             times.add(9 * 60)
             color = Store.meds(this).size % Palette.colors.size
         }
@@ -118,6 +131,7 @@ class EditMedActivity : BaseActivity() {
                 color = color,
                 active = active.isChecked,
                 stock = stock.text?.toString()?.trim()?.toIntOrNull() ?: -1,
+                type = medType,
             )
             Store.upsertMed(this, saved)
             Scheduler.schedule(this, saved)
@@ -130,6 +144,8 @@ class EditMedActivity : BaseActivity() {
         renderTimes()
         renderDays()
         renderColors()
+        renderTypes()
+        findViewById<MaterialButton>(R.id.save).pressable(0.97f)
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -137,6 +153,7 @@ class EditMedActivity : BaseActivity() {
         outState.putIntArray("times", times.toIntArray())
         outState.putInt("days", days)
         outState.putInt("color", color)
+        outState.putString("type", medType)
     }
 
     private fun snack(res: Int) {
@@ -209,8 +226,38 @@ class EditMedActivity : BaseActivity() {
             }
             v.contentDescription = getString(R.string.color_n, i + 1)
             v.layoutParams = LinearLayout.LayoutParams(size, size).apply { marginEnd = gap }
-            v.setOnClickListener { color = i; renderColors() }
+            v.setOnClickListener { color = i; renderColors(); renderTypes() }
             colorsRow.addView(v)
+        }
+    }
+
+    private fun renderTypes() {
+        typesRow.removeAllViews()
+        val tint = Palette.of(color)
+        val glass = com.google.android.material.color.MaterialColors.getColor(typesRow, R.attr.glassFillStrongColor)
+        val stroke = com.google.android.material.color.MaterialColors.getColor(typesRow, R.attr.glassStrokeColor)
+        val onSurface = com.google.android.material.color.MaterialColors.getColor(
+            typesRow, com.google.android.material.R.attr.colorOnSurface
+        )
+        val d = resources.displayMetrics.density
+        MedType.keys.forEach { key ->
+            val item = LayoutInflater.from(this).inflate(R.layout.item_type, typesRow, false)
+            val selected = key == medType
+            item.findViewById<FrameLayout>(R.id.type_circle).background = GradientDrawable().apply {
+                shape = GradientDrawable.OVAL
+                setColor(if (selected) tint else glass)
+                setStroke((1 * d).toInt().coerceAtLeast(1), if (selected) tint else stroke)
+            }
+            val icon = item.findViewById<ImageView>(R.id.type_icon)
+            icon.setImageResource(MedType.icon(key))
+            icon.imageTintList = ColorStateList.valueOf(if (selected) 0xFFFFFFFF.toInt() else onSurface)
+            val label = item.findViewById<TextView>(R.id.type_label)
+            label.setText(MedType.label(key))
+            label.setTextColor(if (selected) tint else onSurface)
+            item.contentDescription = getString(MedType.label(key))
+            item.pressable(0.9f)
+            item.setOnClickListener { medType = key; renderTypes() }
+            typesRow.addView(item)
         }
     }
 

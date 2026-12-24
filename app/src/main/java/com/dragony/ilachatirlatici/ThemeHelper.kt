@@ -32,11 +32,29 @@ object ThemeHelper {
         else -> 0xFF0D9488.toInt()
     }
 
+    /** Mod anahtarları: sistem, açık, koyu, düz siyah, düz beyaz */
+    val modes = listOf("system", "light", "dark", "black", "white")
+
+    fun modeLabel(key: String): Int = when (key) {
+        "light" -> R.string.theme_light
+        "dark" -> R.string.theme_dark
+        "black" -> R.string.theme_black
+        "white" -> R.string.theme_white
+        else -> R.string.theme_system
+    }
+
+    /** Düz siyah ve düz beyaz için ek katman (yoksa 0) */
+    fun modeOverlay(key: String): Int = when (key) {
+        "black" -> R.style.ThemeOverlay_Ilac_ModeBlack
+        "white" -> R.style.ThemeOverlay_Ilac_ModeWhite
+        else -> 0
+    }
+
     fun applyNightMode(ctx: Context) {
         AppCompatDelegate.setDefaultNightMode(
             when (Settings.themeMode(ctx)) {
-                "light" -> AppCompatDelegate.MODE_NIGHT_NO
-                "dark" -> AppCompatDelegate.MODE_NIGHT_YES
+                "light", "white" -> AppCompatDelegate.MODE_NIGHT_NO
+                "dark", "black" -> AppCompatDelegate.MODE_NIGHT_YES
                 else -> AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
             }
         )

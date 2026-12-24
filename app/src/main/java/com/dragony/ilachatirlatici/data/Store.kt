@@ -37,6 +37,7 @@ object Store {
                 color = o.optInt("color", 0),
                 active = o.optBoolean("active", true),
                 stock = o.optInt("stock", -1),
+                type = o.optString("type", "pill").ifBlank { "pill" },
             )
         }
         return out
@@ -58,6 +59,7 @@ object Store {
                 put("color", m.color)
                 put("active", m.active)
                 put("stock", m.stock)
+                put("type", m.type)
             })
         }
         prefs(ctx).edit().putString(KEY_MEDS, arr.toString()).apply()

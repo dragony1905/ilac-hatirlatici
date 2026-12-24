@@ -19,6 +19,7 @@ data class Medication(
     var color: Int,
     var active: Boolean = true,
     var stock: Int = -1,
+    var type: String = "pill",
 ) {
     fun takesOn(day: DayOfWeek): Boolean = days and (1 shl (day.value - 1)) != 0
 

@@ -1,23 +1,32 @@
 package com.dragony.ilachatirlatici.ui
 
+import android.graphics.drawable.ColorDrawable
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.dragony.ilachatirlatici.ThemeHelper
 import com.dragony.ilachatirlatici.data.Settings
 
-/** Seçilen renk temasını her ekrana uygular. */
+/** Seçilen renk temasını ve düz siyah/beyaz modunu her ekrana uygular. */
 abstract class BaseActivity : AppCompatActivity() {
-    private var appliedColor: String? = null
+    private var appliedKey: String? = null
+
+    private fun currentKey(): String = Settings.colorTheme(this) + "/" + Settings.themeMode(this)
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        val key = Settings.colorTheme(this)
-        theme.applyStyle(ThemeHelper.overlay(key), true)
-        appliedColor = key
+        theme.applyStyle(ThemeHelper.overlay(Settings.colorTheme(this)), true)
+        val mode = Settings.themeMode(this)
+        val modeOverlay = ThemeHelper.modeOverlay(mode)
+        if (modeOverlay != 0) theme.applyStyle(modeOverlay, true)
+        appliedKey = currentKey()
         super.onCreate(savedInstanceState)
+        when (mode) {
+            "black" -> window.setBackgroundDrawable(ColorDrawable(0xFF000000.toInt()))
+            "white" -> window.setBackgroundDrawable(ColorDrawable(0xFFFFFFFF.toInt()))
+        }
     }
 
     override fun onResume() {
         super.onResume()
-        if (appliedColor != Settings.colorTheme(this)) recreate()
+        if (appliedKey != currentKey()) recreate()
     }
 }

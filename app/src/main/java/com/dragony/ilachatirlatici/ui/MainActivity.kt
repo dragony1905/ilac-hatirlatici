@@ -12,7 +12,7 @@ import androidx.fragment.app.Fragment
 import com.dragony.ilachatirlatici.R
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.bottomnavigation.BottomNavigationView
-import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+import com.dragony.ilachatirlatici.ui.widget.GlassFab
 
 interface Refreshable {
     fun refresh()
@@ -21,7 +21,7 @@ interface Refreshable {
 class MainActivity : BaseActivity() {
 
     private lateinit var toolbar: MaterialToolbar
-    private lateinit var fab: ExtendedFloatingActionButton
+    private lateinit var fab: GlassFab
     private lateinit var nav: BottomNavigationView
 
     private val notifPermission =
@@ -83,8 +83,14 @@ class MainActivity : BaseActivity() {
             R.id.nav_history -> getString(R.string.tab_history)
             else -> getString(R.string.app_name)
         }
-        if (itemId == R.id.nav_history) fab.hide() else fab.show()
-        if (itemId == R.id.nav_meds) fab.extend() else fab.shrink()
+        val show = itemId != R.id.nav_history
+        if (show && fab.visibility != android.view.View.VISIBLE) {
+            fab.visibility = android.view.View.VISIBLE
+            fab.scaleX = 0.6f; fab.scaleY = 0.6f; fab.alpha = 0f
+            fab.animate().scaleX(1f).scaleY(1f).alpha(1f).setDuration(220).start()
+        } else if (!show) {
+            fab.visibility = android.view.View.GONE
+        }
     }
 
     private fun refreshCurrent() {

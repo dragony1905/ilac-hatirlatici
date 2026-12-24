@@ -121,4 +121,24 @@
     <string name="color_lavender">Lavanta</string>
     <string name="color_rose">Gül</string>
     <string name="color_sunset">Gün batımı</string>
+    <string name="set_appearance">Görünüm</string>
+    <string name="set_reminders">Hatırlatmalar</string>
+    <string name="theme_black">Siyah</string>
+    <string name="theme_white">Beyaz</string>
+    <string name="row_notifications">Bildirimler</string>
+    <string name="row_exact">Tam zamanlı alarmlar</string>
+    <string name="row_battery">Uygulama ve pil ayarları</string>
+    <string name="row_test">Deneme hatırlatması gönder</string>
+    <string name="value_on">Açık</string>
+    <string name="value_off">Kapalı</string>
+    <string name="section_type">Tür</string>
+    <string name="type_pill">Tablet</string>
+    <string name="type_capsule">Kapsül</string>
+    <string name="type_syrup">Şurup</string>
+    <string name="type_drops">Damla</string>
+    <string name="type_injection">İğne</string>
+    <string name="type_cream">Krem</string>
+    <string name="type_inhaler">İnhaler</string>
+    <string name="type_vitamin">Vitamin</string>
+    <string name="taken_of">%2$d dozun %1$d tanesi alındı</string>
 </resources>

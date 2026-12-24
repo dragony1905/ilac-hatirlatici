@@ -11,8 +11,8 @@ android {
         applicationId "com.dragony.ilachatirlatici"
         minSdk 26
         targetSdk 34
-        versionCode 3
-        versionName "1.2"
+        versionCode 4
+        versionName "1.3"
     }
 
     // Her derlemede aynı imza: güncellemeyi kurarken eski sürümü silmek gerekmez

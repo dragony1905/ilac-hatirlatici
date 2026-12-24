@@ -6,12 +6,15 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.dragony.ilachatirlatici.LocaleHelper
+import com.dragony.ilachatirlatici.MedType
+import com.dragony.ilachatirlatici.ui.widget.pressable
 import com.dragony.ilachatirlatici.Palette
 import com.dragony.ilachatirlatici.R
 import com.dragony.ilachatirlatici.TimeUtil
@@ -72,9 +75,8 @@ class MedsFragment : Fragment(), Refreshable {
             val ctx = v.context
             val med = meds[position]
             val color = Palette.of(med.color)
-            val avatar = v.findViewById<TextView>(R.id.avatar)
-            avatar.backgroundTintList = ColorStateList.valueOf(color)
-            avatar.text = med.name.trim().take(1).uppercase(LocaleHelper.locale(ctx))
+            v.findViewById<View>(R.id.avatar).backgroundTintList = ColorStateList.valueOf(color)
+            v.findViewById<ImageView>(R.id.avatar_icon).setImageResource(MedType.icon(med.type))
             v.findViewById<TextView>(R.id.name).text =
                 if (med.dose.isNotBlank()) "${med.name} · ${med.dose}" else med.name
             v.findViewById<TextView>(R.id.times).text = med.times.sorted().joinToString("  ") { TimeUtil.fmt(it) }
@@ -98,6 +100,7 @@ class MedsFragment : Fragment(), Refreshable {
                 else -> badge.visibility = View.GONE
             }
             v.alpha = if (med.active) 1f else 0.6f
+            v.pressable(0.97f)
             v.setOnClickListener {
                 startActivity(Intent(ctx, EditMedActivity::class.java).putExtra(EditMedActivity.EXTRA_ID, med.id))
             }

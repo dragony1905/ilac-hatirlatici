@@ -121,4 +121,24 @@
     <string name="color_lavender">Lavender</string>
     <string name="color_rose">Rose</string>
     <string name="color_sunset">Sunset</string>
+    <string name="set_appearance">Appearance</string>
+    <string name="set_reminders">Reminders</string>
+    <string name="theme_black">Black</string>
+    <string name="theme_white">White</string>
+    <string name="row_notifications">Notifications</string>
+    <string name="row_exact">Exact-time alarms</string>
+    <string name="row_battery">App and battery settings</string>
+    <string name="row_test">Send a test reminder</string>
+    <string name="value_on">On</string>
+    <string name="value_off">Off</string>
+    <string name="section_type">Type</string>
+    <string name="type_pill">Pill</string>
+    <string name="type_capsule">Capsule</string>
+    <string name="type_syrup">Syrup</string>
+    <string name="type_drops">Drops</string>
+    <string name="type_injection">Injection</string>
+    <string name="type_cream">Cream</string>
+    <string name="type_inhaler">Inhaler</string>
+    <string name="type_vitamin">Vitamin</string>
+    <string name="taken_of">%1$d of %2$d taken</string>
 </resources>

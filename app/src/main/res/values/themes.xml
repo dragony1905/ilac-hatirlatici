@@ -25,10 +25,32 @@
         <item name="android:windowLightNavigationBar">@bool/light_bars</item>
 
         <item name="glassTintColor">@color/glass_tint</item>
+        <item name="glassFillColor">@color/glass_fill</item>
+        <item name="glassFillStrongColor">@color/glass_fill_strong</item>
+        <item name="glassStrokeColor">@color/glass_stroke</item>
+        <item name="glassSheenColor">@color/glass_sheen</item>
+        <item name="glassDialogColor">@color/glass_dialog</item>
+        <item name="liquidEnabled">true</item>
         <item name="blobColor1">@color/blob_1</item>
         <item name="blobColor2">@color/blob_2</item>
         <item name="blobColor3">@color/blob_3</item>
         <item name="blobColor4">@color/blob_4</item>
+
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceDisplaySmall">@style/Ilac.Text.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/Ilac.Text.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/Ilac.Text.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/Ilac.Text.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/Ilac.Text.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/Ilac.Text.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/Ilac.Text.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/Ilac.Text.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/Ilac.Text.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Ilac.Text.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/Ilac.Text.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/Ilac.Text.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/Ilac.Text.LabelSmall</item>
 
         <item name="materialCardViewStyle">@style/Ilac.Card</item>
         <item name="shapeAppearanceCornerLarge">@style/Ilac.Shape.Large</item>
@@ -48,40 +70,40 @@
     </style>
 
     <style name="Ilac.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
-        <item name="backgroundTint">@color/glass_dialog</item>
+        <item name="backgroundTint">?attr/glassDialogColor</item>
     </style>
 
     <!-- Buzlu cam kart -->
     <style name="Ilac.Card" parent="Widget.Material3.CardView.Filled">
-        <item name="cardBackgroundColor">@color/glass_fill</item>
+        <item name="cardBackgroundColor">?attr/glassFillColor</item>
         <item name="cardCornerRadius">28dp</item>
         <item name="cardElevation">0dp</item>
-        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="strokeColor">?attr/glassStrokeColor</item>
         <item name="strokeWidth">1dp</item>
     </style>
 
     <style name="Ilac.Card.Strong">
-        <item name="cardBackgroundColor">@color/glass_fill_strong</item>
+        <item name="cardBackgroundColor">?attr/glassFillStrongColor</item>
     </style>
 
     <style name="Ilac.Chip.Filter" parent="Widget.Material3.Chip.Filter">
         <item name="chipBackgroundColor">@color/chip_glass_bg</item>
-        <item name="chipStrokeColor">@color/glass_stroke</item>
+        <item name="chipStrokeColor">?attr/glassStrokeColor</item>
         <item name="chipStrokeWidth">1dp</item>
         <item name="chipCornerRadius">50dp</item>
         <item name="chipMinHeight">40dp</item>
     </style>
 
     <style name="Ilac.Chip.Input" parent="Widget.Material3.Chip.Input">
-        <item name="chipBackgroundColor">@color/glass_fill</item>
-        <item name="chipStrokeColor">@color/glass_stroke</item>
+        <item name="chipBackgroundColor">?attr/glassFillColor</item>
+        <item name="chipStrokeColor">?attr/glassStrokeColor</item>
         <item name="chipStrokeWidth">1dp</item>
         <item name="chipCornerRadius">50dp</item>
         <item name="chipMinHeight">44dp</item>
     </style>
 
     <style name="Ilac.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
-        <item name="boxBackgroundColor">@color/glass_fill</item>
+        <item name="boxBackgroundColor">?attr/glassFillColor</item>
         <item name="boxStrokeColor">?attr/colorPrimary</item>
         <item name="boxCornerRadiusTopStart">18dp</item>
         <item name="boxCornerRadiusTopEnd">18dp</item>
@@ -90,15 +112,21 @@
     </style>
 
     <style name="Ilac.GlassButton" parent="Widget.Material3.Button.TonalButton">
-        <item name="backgroundTint">@color/glass_fill_strong</item>
-        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">2dp</item>
+        <item name="android:insetBottom">2dp</item>
+        <item name="shapeAppearance">@style/Ilac.Shape.Pill</item>
+        <item name="backgroundTint">?attr/glassFillStrongColor</item>
+        <item name="strokeColor">?attr/glassStrokeColor</item>
         <item name="strokeWidth">1dp</item>
         <item name="android:textColor">?attr/colorOnSurface</item>
         <item name="iconTint">?attr/colorPrimary</item>
     </style>
 
     <style name="Ilac.ToolbarTitle" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">-0.01</item>
     </style>
 
     <style name="Ilac.SectionTitle" parent="">
@@ -118,5 +146,97 @@
 
     <style name="Ilac.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
         <item name="android:color">?attr/glassTintColor</item>
+    </style>
+
+    <!-- Düz siyah (AMOLED) -->
+    <style name="ThemeOverlay.Ilac.ModeBlack" parent="">
+        <item name="android:windowBackground">@color/pure_black</item>
+        <item name="android:colorBackground">@color/pure_black</item>
+        <item name="colorSurface">@color/pure_black</item>
+        <item name="glassFillColor">#FF141416</item>
+        <item name="glassFillStrongColor">#FF1C1C1E</item>
+        <item name="glassStrokeColor">#FF2C2C2E</item>
+        <item name="glassSheenColor">@android:color/transparent</item>
+        <item name="glassDialogColor">#FF1C1C1E</item>
+        <item name="liquidEnabled">false</item>
+    </style>
+
+    <!-- Düz beyaz -->
+    <style name="ThemeOverlay.Ilac.ModeWhite" parent="">
+        <item name="android:windowBackground">@color/pure_white</item>
+        <item name="android:colorBackground">@color/pure_white</item>
+        <item name="colorSurface">@color/pure_white</item>
+        <item name="glassFillColor">#FFF2F2F7</item>
+        <item name="glassFillStrongColor">#FFF2F2F7</item>
+        <item name="glassStrokeColor">#FFE5E5EA</item>
+        <item name="glassSheenColor">@android:color/transparent</item>
+        <item name="glassDialogColor">#FFFFFFFF</item>
+        <item name="liquidEnabled">false</item>
+    </style>
+
+    <style name="Ilac.Text.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Ilac.Text.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Ilac.Text.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Ilac.Text.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Ilac.Text.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+    </style>
+    <style name="Ilac.Text.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Ilac.Text.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Ilac.Text.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Ilac.Text.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Ilac.Text.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Ilac.Text.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Ilac.Text.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="Ilac.Text.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- Hap şeklinde dolgulu buton -->
+    <style name="Ilac.PillButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="elevation">0dp</item>
+        <item name="shapeAppearance">@style/Ilac.Shape.Pill</item>
     </style>
 </resources>

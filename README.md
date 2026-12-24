@@ -43,7 +43,9 @@
 | 🗓️ **Geçmiş** | Gün gün alınan, atlanan ve kaçırılan dozlar. |
 | 🌍 **Türkçe ve İngilizce** | Ayarlardan dil değiştirilebilir. |
 | 🌙 **Koyu tema** ve **cam görünüm** | Yavaşça hareket eden renkli arka plan üstünde buzlu cam kartlar ve yüzen cam alt menü. |
-| 🎨 **Tema seçimi** | Ayarlardan Sistem / Açık / Koyu mod ve 5 renk teması: Turkuaz, Okyanus, Lavanta, Gül, Gün batımı. |
+| 🎨 **Tema seçimi** | Sistem, Açık, Koyu, düz Siyah (AMOLED) ve düz Beyaz mod; 5 renk teması: Turkuaz, Okyanus, Lavanta, Gül, Gün batımı. |
+| 💊 **İlaç türleri** | Tablet, kapsül, şurup, damla, iğne, krem, inhaler ve vitamin için ayrı ince çizgili simgeler. |
+| ✍️ **Modern görünüm** | Inter yazı tipi, iOS tarzı anahtar ve segment seçiciler, basınca hafif titreşim ve küçülme efekti. |
 
 > Yukarıdaki görsel bir tanıtım çizimidir, uygulamadan alınmış ekran görüntüsü değildir.
 
@@ -105,7 +107,9 @@ gradle assembleDebug
 - Optional "Tell family" button on missed doses: opens your phone's share sheet with a ready text. Nothing is sent automatically and no SMS permission is needed
 - Pill stock tracking with low-stock warning
 - History, Turkish and English (switch in Settings)
-- Theme picker: System / Light / Dark and 5 color themes (Teal, Ocean, Lavender, Rose, Sunset)
+- Theme picker: System / Light / Dark / pure Black (AMOLED) / pure White, and 5 color themes
+- Medicine types with their own line icons (tablet, capsule, syrup, drops, injection, cream, inhaler, vitamin)
+- Inter font, iOS-style switches and segmented controls with haptics
 - Frosted glass cards over a slowly moving colorful background, with a floating glass bottom bar
 
 **Privacy:** only notification, exact alarm, start at boot and vibrate permissions. No SMS, contacts, location, accessibility or internet. Your data stays on your phone.
@@ -125,3 +129,5 @@ On Xiaomi, Huawei or Oppo phones, set the app's battery option to **No restricti
 </details>
 
 <p align="center"><sub>Kotlin · Material 3 · Android 8.0+</sub></p>
+
+<p align="center"><sub>Yazı tipi: <a href="docs/INTER-FONT-LICENSE.txt">Inter</a> (SIL Open Font License 1.1)</sub></p>

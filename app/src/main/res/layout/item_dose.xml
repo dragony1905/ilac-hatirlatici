@@ -17,15 +17,23 @@
         android:paddingEnd="12dp"
         android:paddingBottom="14dp">
 
-        <View
+        <FrameLayout
             android:id="@+id/color_bar"
-            android:layout_width="6dp"
-            android:layout_height="48dp"
-            android:background="@drawable/bg_pill_badge" />
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle">
+
+            <ImageView
+                android:id="@+id/type_icon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
 
         <TextView
             android:id="@+id/time"
-            android:layout_width="64dp"
+            android:layout_width="60dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="12dp"
             android:textAppearance="?attr/textAppearanceTitleLarge"
@@ -73,7 +81,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_take"
-            style="@style/Widget.Material3.Button.TonalButton"
+            style="@style/Ilac.PillButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/action_taken"

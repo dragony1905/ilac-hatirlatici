@@ -30,17 +30,14 @@
         android:layout_marginBottom="100dp"
         app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
-    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+    <com.dragony.ilachatirlatici.ui.widget.GlassFab
         android:id="@+id/fab_add"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
         android:layout_gravity="bottom|end"
-        android:layout_marginEnd="20dp"
-        android:layout_marginBottom="112dp"
-        android:text="@string/add_med"
-        app:elevation="6dp"
-        app:icon="@drawable/ic_add"
-        app:shapeAppearanceOverlay="@style/Ilac.Shape.Pill" />
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="108dp"
+        android:contentDescription="@string/add_med" />
 
     <!-- Yüzen cam alt menü -->
     <com.google.android.material.card.MaterialCardView

@@ -12,7 +12,10 @@ import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.dragony.ilachatirlatici.MedType
 import com.dragony.ilachatirlatici.Palette
+import com.dragony.ilachatirlatici.ui.widget.haptic
+import com.dragony.ilachatirlatici.ui.widget.pressable
 import com.dragony.ilachatirlatici.R
 import com.dragony.ilachatirlatici.TimeUtil
 import com.dragony.ilachatirlatici.alarm.DoseActions
@@ -163,6 +166,7 @@ class TodayFragment : Fragment(), Refreshable {
             val ctx = v.context
             val color = Palette.of(o.med.color)
             v.findViewById<View>(R.id.color_bar).backgroundTintList = ColorStateList.valueOf(color)
+            v.findViewById<android.widget.ImageView>(R.id.type_icon).setImageResource(MedType.icon(o.med.type))
             v.findViewById<TextView>(R.id.time).text = TimeUtil.fmt(o.minuteOfDay)
             v.findViewById<TextView>(R.id.name).text = o.med.name
             val detail = v.findViewById<TextView>(R.id.detail)
@@ -188,7 +192,10 @@ class TodayFragment : Fragment(), Refreshable {
             val skip = v.findViewById<MaterialButton>(R.id.btn_skip)
             take.visibility = if (pending) View.VISIBLE else View.GONE
             skip.visibility = if (rec == null) View.VISIBLE else View.GONE
+            take.pressable(0.92f)
+            skip.pressable(0.9f)
             take.setOnClickListener {
+                it.haptic()
                 DoseActions.mark(ctx, o.med, o.at, DoseStatus.TAKEN)
                 refresh()
             }

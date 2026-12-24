@@ -36,6 +36,10 @@ class LiquidBackground @JvmOverloads constructor(
         Blob(MaterialColors.getColor(context, R.attr.blobColor4, ContextCompat.getColor(context, R.color.blob_4)), 0.85f, 0.92f, 0.45f, 0.75f, 0.11f),
     )
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val liquidOn: Boolean = run {
+        val tv = android.util.TypedValue()
+        if (context.theme.resolveAttribute(R.attr.liquidEnabled, tv, true)) tv.data != 0 else true
+    }
     private var t = 0f
     private var animator: ValueAnimator? = null
 
@@ -57,7 +61,7 @@ class LiquidBackground @JvmOverloads constructor(
         super.onDraw(canvas)
         val w = width.toFloat()
         val h = height.toFloat()
-        if (w <= 0f || h <= 0f) return
+        if (!liquidOn || w <= 0f || h <= 0f) return
         val size = max(w, h)
         blobs.forEach { b ->
             val shader = b.shader ?: return@forEach
@@ -74,7 +78,7 @@ class LiquidBackground @JvmOverloads constructor(
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
-        if (!ValueAnimator.areAnimatorsEnabled()) return
+        if (!liquidOn || !ValueAnimator.areAnimatorsEnabled()) return
         animator = ValueAnimator.ofFloat(0f, 1f).apply {
             duration = 24_000L
             repeatCount = ValueAnimator.INFINITE
