@@ -46,7 +46,8 @@ class MainActivity : AppCompatActivity() {
         nav.setOnItemSelectedListener { show(it.itemId); true }
         nav.setOnItemReselectedListener { refreshCurrent() }
         if (savedInstanceState == null) {
-            nav.selectedItemId = R.id.nav_today
+            // İlk sekme zaten seçili olduğu için dinleyici çalışmaz, ekranı elle aç
+            show(R.id.nav_today)
         } else {
             updateChrome(nav.selectedItemId)
         }
